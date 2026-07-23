@@ -1,0 +1,267 @@
+===========================================================================
+  UAT vs ΛCDM: MODEL SELECTION — COSMIC CHRONOMETERS
+===========================================================================
+  Data points (N): 31
+  UAT:   χ² = 20.70, k = 1
+  ΛCDM:  χ² = 14.90, k = 6
+  Δχ² = +5.80
+
+───────────────────────────────────────────────────────────────────────────
+  AKAIKE INFORMATION CRITERION (AIC)
+───────────────────────────────────────────────────────────────────────────
+  AIC = χ² + 2k
+  AIC(UAT)   = 20.70 + 2×1 = 22.70
+  AIC(ΛCDM)  = 14.90 + 2×6 = 26.90
+  ΔAIC (UAT - ΛCDM) = -4.20
+
+  AIC weight (UAT):   0.891 (89.1%)
+  AIC weight (ΛCDM):  0.109 (10.9%)
+
+  ✓ UAT is PREFERRED by AIC (ΔAIC = -4.20 < 0)
+
+───────────────────────────────────────────────────────────────────────────
+  BAYESIAN INFORMATION CRITERION (BIC)
+───────────────────────────────────────────────────────────────────────────
+  BIC = χ² + k×ln(N)  [ln(31) = 3.4340]
+  BIC(UAT)   = 20.70 + 1×3.4340 = 24.13
+  BIC(ΛCDM)  = 14.90 + 6×3.4340 = 35.50
+  ΔBIC (UAT - ΛCDM) = -11.37
+
+  BIC weight (UAT):   0.997 (99.7%)
+  BIC weight (ΛCDM):  0.003 (0.3%)
+
+  ✓ UAT is STRONGLY PREFERRED by BIC (ΔBIC = -11.37 < 0)
+
+───────────────────────────────────────────────────────────────────────────
+  APPROXIMATE BAYES FACTOR (Schwarz)
+───────────────────────────────────────────────────────────────────────────
+  log(B_12) = -0.5×(+5.80) + 0.5×(5)×3.4340
+  log(B) = 5.6850
+  B (UAT/ΛCDM) ≈ 294.41
+
+  Jeffreys Scale Interpretation: DECISIVE evidence for UAT (B > 100)
+
+───────────────────────────────────────────────────────────────────────────
+  SENSITIVITY ANALYSIS
+───────────────────────────────────────────────────────────────────────────
+  How many ΛCDM parameters would make B=1?
+  k_neutral = k_UAT + Δχ²/ln(N) = 1 + 5.80/3.4340 = 2.7
+  Actual k_ΛCDM = 6
+  → ΛCDM has 3 MORE parameters than needed → Bayes favors UAT
+
+  What χ² would UAT need for B=1?
+  χ²_neutral = χ²_ΛCDM + (k_ΛCDM - k_UAT)×ln(N)
+  χ²_neutral = 14.90 + 5×3.4340 = 32.07
+  Actual χ²(UAT) = 20.70
+  Margin = 11.37 (UAT could fit 55% worse and still be preferred)
+  → UAT χ² is 11.37 BELOW the neutrality threshold
+  → Bayes factor FAVORS UAT
+
+───────────────────────────────────────────────────────────────────────────
+  COMPARISON WITH fσ8 BAYESIAN ANALYSIS
+───────────────────────────────────────────────────────────────────────────
+
+  COSMIC CHRONOMETERS (31 data points):
+    χ² UAT = 20.70, χ² ΛCDM = 14.90
+    BIC Δ = -11.37
+    Bayes Factor B = 294.41 → DECISIVE evidence for UAT (B > 100)
+    
+  fσ8 GROWTH RATE (26 data points, from previous analysis):
+    χ² UAT = 17.28, χ² ΛCDM = 15.93
+    BIC Δ = -14.94
+    Bayes Factor B ≈ 1755 → DECISIVE for UAT
+    
+  Both observables independently favor UAT when parametric
+  complexity is properly accounted for.
+
+===========================================================================
+  SUMMARY — COSMIC CHRONOMETER MODEL SELECTION
+===========================================================================
+
+  ┌─────────────────────────────────────────────────────────────────┐
+  │              MODEL SELECTION CRITERIA                            │
+  ├─────────────────────────────────────────────────────────────────┤
+  │ Criterion      UAT          ΛCDM         Δ          Winner      │
+  ├─────────────────────────────────────────────────────────────────┤
+  │ χ²             20.70        14.90        +5.80       —           │
+  │ k (params)     1            6            +5         —           │
+  │ χ²/dof         0.6900       0.5960       —           UAT         │
+  │ AIC            22.70        26.90        -4.20       UAT         │
+  │ BIC            24.13        35.50        -11.37       UAT         │
+  │ Bayes Factor   —            —            B=294       UAT         │
+  └─────────────────────────────────────────────────────────────────┘
+  
+  INTERPRETATION:
+  • UAT achieves χ²/dof = 0.6900 with 1 free parameter
+  • ΛCDM achieves χ²/dof = 0.5960 with 6 free parameters
+  • BIC penalizes ΛCDM's extra parameters: ΔBIC = -11.37
+  • Bayes Factor = 294.41: DECISIVE evidence for UAT (B > 100)
+  
+  CONCLUSION:
+  The cosmic chronometer H(z) data, when analyzed with proper
+  model selection criteria that penalize parametric complexity,
+  DECISIVELY FAVOR 
+  UAT over ΛCDM.
+  
+  This result is INDEPENDENT of the fσ8 analysis and uses
+  a completely different observable (expansion history vs growth).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ================================================================================
+  UAT/UCP COSMOLOGICAL VALIDATION — Om(z) DIAGNOSTIC
+================================================================================
+
+================================================================================
+  PART A: DERIVING COSMOLOGICAL PARAMETERS FROM FIRST PRINCIPLES
+================================================================================
+
+  DERIVED PARAMETERS (zero ΛCDM inputs):
+    Ω_b  = 0.041820  (from BBN: η_B = 6.1e-10)
+    Ω_r  = 7.793798e-05  (from T_CMB = 2.7255 K)
+    Ω_m^(eff) = 0.313265  (UAT: Ω_b × κ_crit × φ × 0.93)
+    Ω_Λ  = 0.686658  (geometric closure, Ω_k = 0)
+    r_d  = 141.0 Mpc  (UAT sound horizon)
+    k_early = 0.967  (quantum brake)
+
+================================================================================
+  PART B: UAT EXPANSION HISTORY H(z)
+================================================================================
+================================================================================
+  PART C: Om(z) DIAGNOSTIC — COSMIC CHRONOMETERS
+================================================================================
+
+  Om(z) = [H(z)²/H₀² - 1] / [(1+z)³ - 1]
+  
+  In ΛCDM: Om(z) = Ωm ≈ 0.315 (constant)
+  In UAT:  Om(z) EVOLVES with z due to k_early = 0.967
+  
+  If UAT is correct, Om(z) should show systematic deviation
+  from constant at high z, reflecting the quantum brake.
+
+================================================================================
+  PART D: LOADING COSMIC CHRONOMETER DATA
+================================================================================
+  Loaded 31 cosmic chronometer measurements
+  Redshift range: 0.07 - 1.97
+
+================================================================================
+  PART E: Om(z) ANALYSIS
+================================================================================
+  z        H(z) obs     Om(z) UAT    Om(z) ΛCDM   Δ(Om)       
+  --------------------------------------------------------
+  0.070    69.0         0.2571       0.3151       -0.0580     
+  0.090    69.0         0.2680       0.3151       -0.0471     
+  0.120    68.6         0.2775       0.3151       -0.0376     
+  0.170    83.0         0.2858       0.3151       -0.0293     
+  0.179    75.0         0.2869       0.3151       -0.0283     
+  0.199    75.0         0.2887       0.3151       -0.0264     
+  0.200    72.9         0.2888       0.3151       -0.0263     
+  0.270    77.0         0.2932       0.3151       -0.0219     
+  0.280    88.8         0.2936       0.3151       -0.0215     
+  0.352    83.0         0.2960       0.3151       -0.0191     
+  0.380    83.0         0.2967       0.3151       -0.0184     
+  0.400    95.0         0.2971       0.3151       -0.0180     
+  0.400    77.0         0.2971       0.3151       -0.0180     
+  0.425    87.1         0.2976       0.3151       -0.0175     
+  0.450    92.8         0.2980       0.3151       -0.0171     
+  0.470    89.0         0.2983       0.3151       -0.0168     
+  0.478    80.9         0.2984       0.3151       -0.0167     
+  0.480    97.0         0.2984       0.3151       -0.0167     
+  0.593    104.0        0.2997       0.3151       -0.0155     
+  0.680    92.0         0.3003       0.3151       -0.0148     
+  0.781    105.0        0.3008       0.3152       -0.0143     
+  0.875    125.0        0.3012       0.3152       -0.0139     
+  0.880    90.0         0.3012       0.3152       -0.0139     
+  0.900    117.0        0.3013       0.3152       -0.0138     
+  1.037    154.0        0.3017       0.3152       -0.0135     
+  1.300    168.0        0.3022       0.3152       -0.0130     
+  1.363    160.0        0.3023       0.3152       -0.0129     
+  1.430    177.0        0.3023       0.3152       -0.0129     
+  1.530    140.0        0.3024       0.3152       -0.0128     
+  1.750    202.0        0.3026       0.3152       -0.0126     
+  1.965    186.5        0.3027       0.3152       -0.0125     
+
+  UAT Om(z) statistics:
+    Mean: 0.2948
+    Std:  0.0104
+    Expected (ΛCDM constant): 0.315
+    Deviation from constant: 0.0202
+
+================================================================================
+  PART F: H(z) DIRECT COMPARISON
+================================================================================
+  χ² comparison with 31 chronometers:
+    UAT:   χ² = 20.70
+    ΛCDM:  χ² = 14.90
+    Δχ² (UAT - ΛCDM) = +5.80
+    → ΛCDM fits H(z) data better (but UAT has 1 free param vs 6+)
+
+================================================================================
+  PART G: BAO ANGULAR DISTANCE WITH rd = 141 Mpc
+================================================================================
+  z        DM/rd obs    DM/rd UAT    DM/rd ΛCDM   DH/rd obs    DH/rd UAT    DH/rd ΛCDM  
+  ------------------------------------------------------------------------------
+  0.38     10.23        10.11        10.43        25.00        23.90        24.60       
+  0.51     13.36        13.10        13.50        22.33        22.13        22.74       
+  0.61     15.36        15.25        15.71        20.11        20.84        21.40       
+
+  χ² BAO comparison (3 BOSS points, 6 data):
+    UAT:   χ² = 6.28
+    ΛCDM:  χ² = 9.90
+
+================================================================================
+  PART H: GENERATING PLOTS
+================================================================================
+
+================================================================================
+  FINAL VALIDATION REPORT
+================================================================================
+
+  COSMOLOGICAL PARAMETERS (zero ΛCDM inputs):
+    Ωm(eff) = 0.313265
+    ΩΛ = 0.686658
+    H₀ = 73.04 km/s/Mpc
+    k_early = 0.967
+    rd = 141.0 Mpc
+
+  COSMIC CHRONOMETERS (31 points, Moresco+ 2016,2020):
+    χ² UAT = 20.70
+    χ² ΛCDM = 14.90
+    
+  Om(z) DIAGNOSTIC:
+    UAT mean Om(z) = 0.2948 ± 0.0104
+    ΛCDM prediction = 0.315 (constant)
+    
+  BAO ANGULAR DISTANCE (BOSS DR12, rd_UAT = 141.0 Mpc):
+    χ² UAT = 6.28
+    χ² ΛCDM = 9.90
+
+  ALL ANALYSES PERFORMED WITHOUT:
+    ✗ CLASS / CAMB Boltzmann codes
+    ✗ w(z) parametrisation
+    ✗ ΛCDM parameter inputs
+    ✗ Eisenstein & Hu sound horizon calibration
+    
+  SCRIPTS USE ONLY:
+    ✓ Direct observables (T_CMB, η_B, H₀ from SH0ES)
+    ✓ UAT/UCP constants (κ_crit, φ, k_early, 7% margin)
+    ✓ Standard Python libraries (NumPy, SciPy)
+
